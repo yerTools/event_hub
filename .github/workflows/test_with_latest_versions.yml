@@ -17,7 +17,7 @@ jobs:
           gleam-version: "1.11.1"
           rebar3-version: "3"
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 24.x
           cache: "npm"
